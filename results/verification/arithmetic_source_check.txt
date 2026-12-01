@@ -1,0 +1,5 @@
+CLA: 131072/131072 PASS (source-equation check)
+RCA: 131072/131072 PASS (source-equation check)
+Wallace Tree: 65536/65536 PASS (source-equation check)
+Array partial-product chain: 65536/65536 PASS (source-equation check)
+Total arithmetic comparisons: 393216. Not HDL simulation or timing sign-off.

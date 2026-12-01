@@ -1,0 +1,27 @@
+# Vivado and simulator generated files
+build/
+.Xil/
+*.cache/
+*.runs/
+*.gen/
+*.hw/
+*.sim/
+*.ip_user_files/
+xsim.dir/
+*.wdb
+*.vcd
+*.vvp
+*.dcp
+*.bit
+*.bin
+*.jou
+*.log
+*.str
+*.tmp
+*.backup
+*.bak
+__pycache__/
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,5 @@
+architecture,data_path_ns,logic_ns,route_ns,logic_levels,slack_ns,clock_period_ns
+RCA,4.24,0.952,3.288,4,5.728,10.0
+CLA,3.763,0.952,2.811,4,6.205,10.0
+Array,5.483,2.653,2.83,7,0.516,6.0
+Wallace,5.35,1.909,3.441,6,0.696,6.0
